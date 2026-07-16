@@ -1,0 +1,87 @@
+body {
+  font-family: Arial;
+  background: #f4f4f4;
+}
+
+.container {
+  width: 300px;
+  margin: 100px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 10px;
+  text-align: center;
+}
+
+input {
+  display: block;
+  width: 90%;
+  margin: 10px auto;
+  padding: 10px;
+}
+
+button {
+  padding: 10px;
+  width: 100%;
+  background: #007bff;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+.container-login {
+  max-width: 600px;
+  margin: 200px auto;
+  padding: 20px;
+}
+
+h2 {
+  color: #0d6efd;
+}
+
+
+
+.todo-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f4f6fb;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 8px;
+}
+
+.todo-item.completed {
+  background: #d1e7dd;
+}
+
+button {
+  margin-left: 5px;
+  border: none;
+  padding: 5px 10px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+button:first-of-type {
+  background: #0d6efd;
+  color: white;
+}
+
+button:last-of-type {
+  background: #d65910;
+  color: white;
+}
+
+.todo-item button {
+  margin-left: 8px;
+  cursor: pointer;
+}
+
+/* FULL PAGE CENTER 
+.login-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f4f6f8;
+}*/
+

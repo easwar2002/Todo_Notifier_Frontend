@@ -1,0 +1,172 @@
+/* RESET */
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: #f4f6f8;
+}
+
+/* MAIN LAYOUT */
+.main-layout {
+  display: flex;
+  height: 100vh;
+}
+
+/* LEFT PANEL */
+.left-panel {
+  width: 28%;
+  background: #ffffff;
+  padding: 25px;
+  border-right: 1px solid #e0e0e0;
+  display: flex;
+  flex-direction: column;
+}
+
+.left-panel h2 {
+  margin-bottom: 5px;
+  color: #333;
+}
+
+.left-panel h3 {
+  margin-bottom: 20px;
+  color: #666;
+  font-weight: normal;
+}
+
+/* ADD BOX */
+.add-box {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* INPUT */
+.add-box input {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  outline: none;
+}
+
+.add-box input:focus {
+  border-color: #4CAF50;
+}
+
+/* BUTTONS */
+.add-box button {
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+/* ADD BUTTON */
+.add-box button:first-of-type {
+  background:#3c54da;
+  color: white;
+}
+
+.add-box button:first-of-type:hover {
+  background: #43a047;
+}
+
+/* LOGOUT BUTTON */
+.add-box button:last-of-type {
+  background: #f44336;
+  color: white;
+}
+
+.add-box button:last-of-type:hover {
+  background: #d32f2f;
+}
+
+/* RIGHT PANEL */
+.right-panel {
+  width: 72%;
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* HEADINGS */
+.right-panel h3 {
+  margin-bottom: 10px;
+  color: #333;
+}
+
+/* SCROLL AREA */
+.scroll-area {
+  overflow-y: auto;
+  padding-right: 10px;
+}
+
+/* TODO CARD */
+.todo-card {
+  background: #ffffff;
+  padding: 12px 15px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid #e0e0e0;
+  transition: 0.2s;
+}
+
+.todo-card:hover {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* COMPLETED TASK */
+.todo-item.completed {
+  background: #f1f1f1;
+  padding: 10px 15px;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* ACTION BUTTONS */
+.actions {
+  display: flex;
+  gap: 6px;
+}
+
+.actions button {
+  border: none;
+  padding: 6px 8px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+/* INDIVIDUAL BUTTON COLORS */
+.actions button:nth-child(1) {
+  background: #4CAF50;
+  color: white;
+}
+
+.actions button:nth-child(2) {
+  background: #2196F3;
+  color: white;
+}
+
+.actions button:nth-child(3) {
+  background: #f44336;
+  color: white;
+}
+
+/* HOVER EFFECT */
+.actions button:hover {
+  opacity: 0.85;
+}
+
+/* EMPTY TEXT */
+p {
+  color: #888;
+  font-size: 14px;
+}

@@ -1,0 +1,76 @@
+/* BACKGROUND SAME AS DASHBOARD */
+.auth-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f4f6f8;
+}
+
+/* CARD STYLE */
+.auth-card {
+  width: 340px;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+/* TITLE */
+.auth-card h2 {
+  margin-bottom: 5px;
+  color: #333;
+  text-decoration: solid;
+}
+
+.subtitle {
+  color: #777;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+/* INPUTS */
+.auth-card input {
+  width: 90%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+}
+
+.auth-card input:focus {
+  border-color: #4CAF50;
+}
+
+/* BUTTON */
+.auth-card button {
+  width: 95%;
+  padding: 10px;
+  background: #3c54da;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.auth-card button:hover {
+  background: #0c21e4;
+}
+
+/* LINKS */
+.link-text {
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+.link-text a {
+  color: #f19a17;
+  text-decoration: none;
+}
+
+.link-text a:hover {
+  text-decoration: underline;
+}
