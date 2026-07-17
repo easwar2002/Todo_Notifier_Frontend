@@ -1,15 +1,18 @@
 import axios from "axios";
 
- export const API = axios.create({
-  baseURL: "http://localhost:8080/users"
-});
 
+const BASE_BACKEND_URL =import.meta.env.VITE_API_BASE_URL || "http://localhost:8080";
+ 
+export const API = axios.create({
+  baseURL: {BASE_BACKEND_URL}/users
+});
+{BASE_BACKEND_URL}
  export const TODO_API = axios.create({
-  baseURL: "http://localhost:8080/todos"
+  baseURL: {BASE_BACKEND_URL}/todos
 });
 
 export const AUTH_API = axios.create({
-  baseURL: "http://localhost:8080/auth"
+  baseURL: {BASE_BACKEND_URL}/auth
 });
 
 export const createTodo = (userId, todo) => {
